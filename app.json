@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "appNotifications",
+    "slug": "appNotifications",
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "72c37b14-7366-406b-972b-efc789b6e929"
+      }
+    },
+    "owner": "scalves"
+  }
+}
